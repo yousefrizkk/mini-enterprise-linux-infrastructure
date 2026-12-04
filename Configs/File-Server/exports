@@ -1,0 +1,2 @@
+# FILE01: export departmental storage to WEB01 only.
+/data/departments 192.168.20.30(rw,sync,no_subtree_check,root_squash)

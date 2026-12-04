@@ -1,0 +1,8 @@
+# FreeIPA DNS records used in the lab
+ipa01.corp.test.   A   192.168.20.10
+file01.corp.test.  A   192.168.20.20
+web01.corp.test.   A   192.168.20.30
+
+# DNS domain: corp.test
+# Kerberos realm: CORP.TEST
+# Reverse zone: 20.168.192.in-addr.arpa

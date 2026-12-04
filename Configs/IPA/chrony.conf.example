@@ -1,0 +1,6 @@
+# Reference settings used on IPA01.
+# Keep the distribution's existing pool/server lines where appropriate.
+pool 2.rocky.pool.ntp.org iburst
+
+# Permit the lab subnet to use IPA01 as an NTP source.
+allow 192.168.20.0/24

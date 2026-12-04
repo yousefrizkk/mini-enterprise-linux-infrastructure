@@ -1,0 +1,10 @@
+*.key
+*.pem
+secrets/
+private/
+credentials/
+
+*.bak
+*.backup
+
+

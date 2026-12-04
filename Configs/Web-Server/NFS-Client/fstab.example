@@ -1,0 +1,2 @@
+# WEB01 NFSv4 automount entry
+file01.corp.test:/data/departments /mnt/departments nfs4 rw,_netdev,nofail,x-systemd.automount,x-systemd.mount-timeout=30 0 0

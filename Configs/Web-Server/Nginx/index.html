@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company Web Server</title>
+<style>
+  :root {
+    --bg: #e8ebee;
+    --panel: #f7f8f9;
+    --ink: #1c2630;
+    --muted: #5b6874;
+    --line: #c5ccd3;
+    --accent: #0b5d8f;
+    --ok: #2e7d4f;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151b21;
+      --panel: #1d252d;
+      --ink: #e6ebef;
+      --muted: #9aa7b3;
+      --line: #33404b;
+      --accent: #5db4e8;
+      --ok: #5fc08a;
+      color-scheme: dark;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { height: 100%; margin: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.5;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+  }
+
+  main {
+    width: 100%;
+    max-width: 560px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 6px solid var(--accent);
+    border-radius: 6px;
+    padding: 36px 36px 28px;
+  }
+
+  .status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 20px;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .status::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--ok);
+  }
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(1.75rem, 5vw, 2.25rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  .lead {
+    margin: 0 0 28px;
+    color: var(--muted);
+    font-size: 1.05rem;
+  }
+
+  dl { margin: 0; border-top: 1px solid var(--line); }
+
+  .row {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  dt { color: var(--muted); }
+
+  dd {
+    margin: 0;
+    font-family: ui-monospace, "SF Mono", Consolas, "Liberation Mono", monospace;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  @media (max-width: 420px) {
+    main { padding: 28px 22px 20px; }
+    .row { grid-template-columns: 1fr; gap: 2px; }
+  }
+</style>
+</head>
+<body>
+  <main>
+    <p class="status">Online</p>
+    <h1>Company Web Server</h1>
+    <p class="lead">Welcome to our Linux Enterprise Web Server.</p>
+
+    <dl>
+      <div class="row"><dt>Hostname</dt><dd>WEB01</dd></div>
+      <div class="row"><dt>IP Address</dt><dd>192.168.20.30</dd></div>
+      <div class="row"><dt>Web Server</dt><dd>Nginx</dd></div>
+      <div class="row"><dt>Protocol</dt><dd>HTTP</dd></div>
+    </dl>
+  </main>
+</body>
+</html>

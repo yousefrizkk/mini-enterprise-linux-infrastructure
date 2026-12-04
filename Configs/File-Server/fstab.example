@@ -1,0 +1,2 @@
+# Example only. Use the actual UUID returned by blkid on FILE01.
+UUID=<DATA-FILESYSTEM-UUID> /data ext4 defaults 0 2

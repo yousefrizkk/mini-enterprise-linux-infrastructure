@@ -1,0 +1,6 @@
+# WEB01 firewalld: allow HTTP from the lab subnet only.
+sudo firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address="192.168.20.0/24" service name="http" accept'
+sudo firewall-cmd --reload
+sudo firewall-cmd --list-all
+
+# HTTP only in this project. Do not open HTTPS/443 unless HTTPS is implemented.

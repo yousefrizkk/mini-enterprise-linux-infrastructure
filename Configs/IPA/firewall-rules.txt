@@ -1,0 +1,17 @@
+# IPA01 firewalld public zone (observed in the lab)
+# Interface: ens160
+# Preserve FreeIPA's required services.
+cockpit
+dhcpv6-client
+dns
+freeipa-ldap
+freeipa-ldaps
+freeipa-replication
+http
+https
+ntp
+ssh
+
+# Review live rules before changing them:
+sudo firewall-cmd --get-active-zones
+sudo firewall-cmd --list-all
